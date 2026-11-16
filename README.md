@@ -59,7 +59,7 @@ Additional experiments: **[NavSpec](https://github.com/eightman999/autoresearch-
 
 ### 🤝 Community & Open Source
 
-I work with the **[地元のLLM community](https://github.com/jimoto-no-llm)** on local-AI tooling, including **[ScrapGpuLibrary](https://github.com/jimoto-no-llm/ScrapGpuLibrary)**, **[rustdsh](https://github.com/jimoto-no-llm/rustdsh)**, and the community **[Bench of Us](https://jimoto-no-llm.github.io/bench-of-us/)** reports.
+I founded and help run the **[地元のLLM community](https://github.com/jimoto-no-llm)** on local-AI tooling, including **[ScrapGpuLibrary](https://github.com/jimoto-no-llm/ScrapGpuLibrary)**, **[rustdsh](https://github.com/jimoto-no-llm/rustdsh)**, and the community **[Bench of Us](https://jimoto-no-llm.github.io/bench-of-us/)** reports.
 
 I also contribute to **[J-LLM on Hugging Face](https://huggingface.co/j-llm)**, sharing Japanese models, tokenizers, and other experimental artifacts. The **[J-series v2](https://huggingface.co/collections/j-llm/j-series-tokenizers-v2)** collection covers multiple tokenizer vocabulary sizes.
 
