@@ -132,6 +132,18 @@ I also run local experiments across **Apple Silicon, CUDA, and legacy OpenCL sys
 
 ---
 
+## 💖 Support My Work
+
+If my open-source projects, benchmarks, or Japanese LLM tools are useful to you, you can support their development through **GitHub Sponsors**:
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-eightman999-pink?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/eightman999)
+
+- Monthly: $3 / $5 / $10 / $25
+- One-time: $1 Water (水代) / $2 Tea (紅茶代) / $3 Lunch (お昼代) / $10
+- Sponsorship covers AI/API and hosting costs and helps keep the projects public and reproducible.
+
+スポンサーシップは、オープンソース開発と再現可能なベンチマーク公開の継続を支えます。
+
 ## 🔗 Links
 
 | | |
