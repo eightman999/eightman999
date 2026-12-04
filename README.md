@@ -21,7 +21,7 @@ More work: [YLSB](https://github.com/eightman999/YLSB) (reproducible local-LLM b
 
 ## Community
 
-help run **地元のLLM**, a Japanese community for local-AI tooling. We maintain the [Bench of Us](https://jimoto-no-llm.github.io) benchmark reports and hold regular meetups and beginner sessions.
+I help run **地元のLLM**, a Japanese community for local-AI tooling. We maintain the [Bench of Us](https://jimoto-no-llm.github.io) benchmark reports and hold regular meetups and beginner sessions.
 
 ## Links
 
