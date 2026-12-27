@@ -324,7 +324,7 @@
 
 ## Forks
 
-149 件
+164 件
 
 | リポジトリ | 主言語 | 容量 (KB) | コード (B) | ★ |
 | --- | --- | ---: | ---: | ---: |
@@ -368,6 +368,7 @@
 | [parapara-anime](https://github.com/eightman999/parapara-anime) | Python | 4,386 | 17,515 | 0 |
 | [air-mixer](https://github.com/eightman999/air-mixer) | Go | 4,371 | 1,242,305 | 0 |
 | [rctab-api](https://github.com/eightman999/rctab-api) | Python | 3,990 | 604,597 | 0 |
+| [ahd](https://github.com/eightman999/ahd) | Python | 3,879 | 46,628 | 0 |
 | [ngb-filterable-dropdown](https://github.com/eightman999/ngb-filterable-dropdown) | TypeScript | 3,178 | 97,344 | 0 |
 | [ComfyUI-BEN3](https://github.com/eightman999/ComfyUI-BEN3) | Python | 3,132 | 46,459 | 0 |
 | [linotak](https://github.com/eightman999/linotak) | Python | 2,905 | 619,427 | 0 |
@@ -387,11 +388,13 @@
 | [Ukaing](https://github.com/eightman999/Ukaing) | Rust | 1,574 | 18,525 | 0 |
 | [rctab-cli](https://github.com/eightman999/rctab-cli) | Python | 1,541 | 72,387 | 0 |
 | [heretic](https://github.com/eightman999/heretic) | Python | 1,426 | 309,306 | 0 |
+| [gamification2](https://github.com/eightman999/gamification2) | Ruby | 1,372 | 62,194 | 0 |
 | [CharameLNetwork](https://github.com/eightman999/CharameLNetwork) | CSS | 1,306 | 1,175 | 0 |
 | [geopathfinder](https://github.com/eightman999/geopathfinder) | Python | 1,212 | 189,012 | 0 |
 | [agent-state-gate](https://github.com/eightman999/agent-state-gate) | Python | 1,133 | 654,113 | 0 |
 | [companion-module-generic-webtable](https://github.com/eightman999/companion-module-generic-webtable) | JavaScript | 1,101 | 304,760 | 0 |
 | [go-quay](https://github.com/eightman999/go-quay) | Go | 1,097 | 1,228,471 | 0 |
+| [mega-menu](https://github.com/eightman999/mega-menu) | JavaScript | 1,078 | 28,432 | 0 |
 | [access](https://github.com/eightman999/access) | JavaScript | 1,071 | 18,855 | 0 |
 | [Lunasense](https://github.com/eightman999/Lunasense) | Rust | 1,025 | 1,131,767 | 0 |
 | [rust-nostd-structs](https://github.com/eightman999/rust-nostd-structs) | Rust | 982 | 1,736,233 | 0 |
@@ -409,16 +412,20 @@
 | [wallet_of_unyu](https://github.com/eightman999/wallet_of_unyu) | — | 666 | 0 | 0 |
 | [docker-volume-backup](https://github.com/eightman999/docker-volume-backup) | Python | 637 | 243,345 | 0 |
 | [node-stylus-lookup](https://github.com/eightman999/node-stylus-lookup) | JavaScript | 633 | 7,184 | 0 |
+| [boss](https://github.com/eightman999/boss) | Go | 608 | 323,423 | 0 |
 | [graphqls-to-asciidoc](https://github.com/eightman999/graphqls-to-asciidoc) | Go | 590 | 419,925 | 0 |
 | [companion-module-tascam-cd](https://github.com/eightman999/companion-module-tascam-cd) | TypeScript | 581 | 144,482 | 0 |
+| [depreman](https://github.com/eightman999/depreman) | JavaScript | 568 | 279,116 | 0 |
 | [Weather](https://github.com/eightman999/Weather) | Perl | 539 | 136,020 | 0 |
 | [PesterConverter](https://github.com/eightman999/PesterConverter) | PowerShell | 524 | 863,677 | 0 |
 | [spawnpoint-express](https://github.com/eightman999/spawnpoint-express) | JavaScript | 509 | 17,644 | 0 |
 | [coeiroink_core](https://github.com/eightman999/coeiroink_core) | Python | 506 | 283,627 | 0 |
 | [tskmstr](https://github.com/eightman999/tskmstr) | Rust | 494 | 182,877 | 0 |
 | [exif_rename](https://github.com/eightman999/exif_rename) | Python | 488 | 38,840 | 0 |
+| [incorrect-quotes-generator](https://github.com/eightman999/incorrect-quotes-generator) | JavaScript | 471 | 36,801 | 0 |
 | [takemura-lab.github.io](https://github.com/eightman999/takemura-lab.github.io) | HTML | 449 | 145,312 | 0 |
 | [ASPA](https://github.com/eightman999/ASPA) | Python | 435 | 286,535 | 0 |
+| [umbridge](https://github.com/eightman999/umbridge) | Python | 409 | 82,949 | 0 |
 | [eodhd](https://github.com/eightman999/eodhd) | Go | 406 | 255,225 | 0 |
 | [python-examination](https://github.com/eightman999/python-examination) | Python | 406 | 79,157 | 0 |
 | [sibling](https://github.com/eightman999/sibling) | Rust | 398 | 125,680 | 0 |
@@ -439,25 +446,31 @@
 | [ane-native](https://github.com/eightman999/ane-native) | C++ | 224 | 231,262 | 0 |
 | [mapredo](https://github.com/eightman999/mapredo) | C++ | 215 | 167,944 | 0 |
 | [system-update-notifier](https://github.com/eightman999/system-update-notifier) | Go | 215 | 20,006 | 0 |
+| [bdaybot](https://github.com/eightman999/bdaybot) | JavaScript | 205 | 22,813 | 0 |
 | [fluent-plugin-formatter-protobuf](https://github.com/eightman999/fluent-plugin-formatter-protobuf) | Ruby | 203 | 15,170 | 0 |
 | [dupels](https://github.com/eightman999/dupels) | Rust | 198 | 54,368 | 0 |
 | [ovos-PHAL-plugin-alsa](https://github.com/eightman999/ovos-PHAL-plugin-alsa) | Python | 195 | 14,380 | 0 |
 | [sakiyomi](https://github.com/eightman999/sakiyomi) | Go | 195 | 367,478 | 0 |
+| [entree](https://github.com/eightman999/entree) | Python | 194 | 125,465 | 0 |
 | [opentelemetry-ext-cli-java](https://github.com/eightman999/opentelemetry-ext-cli-java) | Java | 183 | 41,932 | 0 |
 | [ansible_shed](https://github.com/eightman999/ansible_shed) | Python | 181 | 113,495 | 0 |
 | [checksitemap](https://github.com/eightman999/checksitemap) | Python | 180 | 10,507 | 0 |
 | [Cake.Markdownlint](https://github.com/eightman999/Cake.Markdownlint) | C# | 175 | 16,672 | 0 |
 | [logfmt](https://github.com/eightman999/logfmt) | Go | 172 | 47,274 | 0 |
+| [roxy](https://github.com/eightman999/roxy) | Go | 171 | 23,023 | 0 |
 | [config2args](https://github.com/eightman999/config2args) | Rust | 169 | 6,502 | 0 |
 | [tasks3](https://github.com/eightman999/tasks3) | Python | 167 | 42,310 | 0 |
 | [courseutils](https://github.com/eightman999/courseutils) | Python | 147 | 68,339 | 0 |
 | [turbo-git-diff](https://github.com/eightman999/turbo-git-diff) | Shell | 141 | 2,308 | 0 |
 | [wxdotgov](https://github.com/eightman999/wxdotgov) | Rust | 129 | 68,115 | 0 |
+| [web-metrics-scraper](https://github.com/eightman999/web-metrics-scraper) | Python | 108 | 61,771 | 0 |
 | [pydrivedol](https://github.com/eightman999/pydrivedol) | Python | 106 | 155,884 | 0 |
 | [bash-functions](https://github.com/eightman999/bash-functions) | Shell | 104 | 27,665 | 0 |
 | [claude-code-action](https://github.com/eightman999/claude-code-action) | TypeScript | 99 | 243,372 | 0 |
 | [mcp-local_lm-cli](https://github.com/eightman999/mcp-local_lm-cli) | TypeScript | 87 | 29,631 | 2 |
+| [UMN-Common](https://github.com/eightman999/UMN-Common) | PowerShell | 84 | 27,737 | 0 |
 | [multigifview](https://github.com/eightman999/multigifview) | Python | 79 | 23,839 | 0 |
+| [clipy](https://github.com/eightman999/clipy) | Python | 78 | 96,568 | 0 |
 | [zzcache](https://github.com/eightman999/zzcache) | Go | 71 | 21,368 | 0 |
 | [jscap](https://github.com/eightman999/jscap) | JavaScript | 70 | 17,327 | 0 |
 | [PyBackport](https://github.com/eightman999/PyBackport) | Python | 69 | 12,049 | 0 |
@@ -473,6 +486,8 @@
 | [jp-localization-skill](https://github.com/eightman999/jp-localization-skill) | — | 51 | 0 | 0 |
 | [snapvol](https://github.com/eightman999/snapvol) | Python | 51 | 15,689 | 0 |
 | [Swift-Safe-Collection-Access](https://github.com/eightman999/Swift-Safe-Collection-Access) | Swift | 51 | 58,115 | 0 |
+| [abnf-core](https://github.com/eightman999/abnf-core) | Rust | 42 | 21,360 | 0 |
+| [static-array](https://github.com/eightman999/static-array) | Rust | 38 | 29,903 | 0 |
 | [bury](https://github.com/eightman999/bury) | Ruby | 32 | 6,051 | 0 |
 | [claude-code-base-action](https://github.com/eightman999/claude-code-base-action) | TypeScript | 27 | 36,808 | 0 |
 | [robotic](https://github.com/eightman999/robotic) | Python | 13 | 9,373 | 0 |

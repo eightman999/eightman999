@@ -122,7 +122,7 @@ Language shares use code bytes across the 157 repositories GitHub could classify
 
 </details>
 
-[**View sizes for all 458 public repositories, including 149 forks →**](./profile/repositories.en.md)
+[**View sizes for all 473 public repositories, including 164 forks →**](./profile/repositories.en.md)
 <!-- stats:end -->
 
 ## Community

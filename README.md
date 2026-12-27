@@ -122,7 +122,7 @@ GitHub が言語を判定できた 157 件のコードをバイト数で集計�
 
 </details>
 
-[**全458件のサイズ表（フォーク149件含む） →**](./profile/repositories.md)
+[**全473件のサイズ表（フォーク164件含む） →**](./profile/repositories.md)
 <!-- stats:end -->
 
 ## 地元のLLM
