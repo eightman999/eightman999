@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="192" viewBox="0 0 120 64" role="img">
+<title>Bench of Us</title>
+<!-- Lettering set in Singleline JP Font v1.0.0 by eightman999. -->
+<rect width="120" height="64" rx="4" fill="#153c42"/>
+<g shape-rendering="crispEdges">
+<path fill="#52c6ae" d="M15 13h3v1h-3z"/>
+<path fill="#52c6ae" d="M16 12h1v3h-1z"/>
+<path fill="#52c6ae" d="M95 30h3v1h-3z"/>
+<path fill="#52c6ae" d="M96 29h1v3h-1z"/>
+<path fill="#52c6ae" d="M26 34h3v1h-3z"/>
+<path fill="#52c6ae" d="M27 33h1v3h-1z"/>
+<path fill="#52c6ae" d="M101 9h3v1h-3z"/>
+<path fill="#52c6ae" d="M102 8h1v3h-1z"/>
+<path fill="#fff0d5" d="M28 8h1v1h-1z"/>
+<path fill="#fff0d5" d="M10 28h1v1h-1z"/>
+<path fill="#fff0d5" d="M86 8h1v1h-1z"/>
+<path fill="#fff0d5" d="M110 20h1v1h-1z"/>
+<path fill="#fff0d5" d="M14 38h1v1h-1z"/>
+<path fill="#fff0d5" d="M77 38h1v1h-1z"/>
+<path fill="#52c6ae" d="M6 44h108v1h-108z"/>
+<path fill="#1a1532" d="M36 12h52v24h-52z"/>
+<path fill="#5bceaa" d="M35 10h50v24h-50z"/>
+<path fill="#a5c3d2" d="M33 8h3v31h-3z"/>
+<path fill="#fff0d5" d="M31 8h4v2h-4z"/>
+<path fill="#1a1532" d="M33 13h2v3h-2z"/>
+<path fill="#1a1532" d="M33 18h2v3h-2z"/>
+<path fill="#27617b" d="M38 12h45v20h-45z"/>
+<path fill="#ffd782" d="M41 34h31v4h-31z"/>
+<path fill="#164851" d="M46 34h2v4h-2z"/>
+<path fill="#a66750" d="M49 34h1v4h-1z"/>
+<path fill="#a66750" d="M52 34h1v4h-1z"/>
+<path fill="#a66750" d="M55 34h1v4h-1z"/>
+<path fill="#a66750" d="M58 34h1v4h-1z"/>
+<path fill="#a66750" d="M61 34h1v4h-1z"/>
+<path fill="#a66750" d="M64 34h1v4h-1z"/>
+<path fill="#a66750" d="M67 34h1v4h-1z"/>
+<path fill="#a66750" d="M70 34h1v4h-1z"/>
+<path fill="#1a1532" d="M43 13h12v2h2v2h1v10h-2v2h-2v2h-10v-2h-2v-2h-2V17h1v-2h2z"/>
+<g transform="translate(49 22) rotate(0)">
+<path fill="#70bdd0" d="M-1-7h4v2H1v3h-2z"/>
+</g>
+<g transform="translate(49 22) rotate(90)">
+<path fill="#70bdd0" d="M-1-7h4v2H1v3h-2z"/>
+</g>
+<g transform="translate(49 22) rotate(180)">
+<path fill="#70bdd0" d="M-1-7h4v2H1v3h-2z"/>
+</g>
+<g transform="translate(49 22) rotate(270)">
+<path fill="#70bdd0" d="M-1-7h4v2H1v3h-2z"/>
+</g>
+<path fill="#78f6d0" d="M47 20h4v4h-4z"/>
+<path fill="#1a1532" d="M65 13h12v2h2v2h1v10h-2v2h-2v2h-10v-2h-2v-2h-2V17h1v-2h2z"/>
+<g transform="translate(71 22) rotate(0)">
+<path fill="#70bdd0" d="M-1-7h4v2H1v3h-2z"/>
+</g>
+<g transform="translate(71 22) rotate(90)">
+<path fill="#70bdd0" d="M-1-7h4v2H1v3h-2z"/>
+</g>
+<g transform="translate(71 22) rotate(180)">
+<path fill="#70bdd0" d="M-1-7h4v2H1v3h-2z"/>
+</g>
+<g transform="translate(71 22) rotate(270)">
+<path fill="#70bdd0" d="M-1-7h4v2H1v3h-2z"/>
+</g>
+<path fill="#78f6d0" d="M69 20h4v4h-4z"/>
+</g>
+<text x="8" y="58" font-family="ui-monospace, Menlo, Consolas, monospace" fill="#fff0d5" font-size="10" font-weight="700">Bench of Us</text>
+<path fill="#78f6d0" d="M101 50h10v10h-2v-7l-8 8-1.5-1.5 8-8H101z"/>
+</svg>

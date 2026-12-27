@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="302" viewBox="0 0 520 151" role="img">
+<title>Code by language · 28 languages</title>
+<rect width="520" height="151" rx="7" fill="#211b37"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="18" y="26" font-size="16" font-weight="700" text-anchor="start" fill="#fff0d5">Code by language · 28 languages</text>
+<text x="502" y="26" font-size="14" font-weight="500" text-anchor="end" fill="#d1c7e4">62,994,486 B</text>
+<rect x="18.00" y="41" width="136.85" height="17" fill="#78f6d0"/>
+<rect x="18.00" y="73" width="10.00" height="10" fill="#78f6d0"/>
+<text x="34" y="83" font-size="14" font-weight="500" text-anchor="start" fill="#fff0d5">Python</text>
+<text x="164" y="83" font-size="14" font-weight="700" text-anchor="end" fill="#78f6d0">28.3%</text>
+<rect x="154.85" y="41" width="110.16" height="17" fill="#ffb36b"/>
+<rect x="187.00" y="73" width="10.00" height="10" fill="#ffb36b"/>
+<text x="203" y="83" font-size="14" font-weight="500" text-anchor="start" fill="#fff0d5">HTML</text>
+<text x="333" y="83" font-size="14" font-weight="700" text-anchor="end" fill="#ffb36b">22.8%</text>
+<rect x="265.01" y="41" width="72.98" height="17" fill="#ed91b3"/>
+<rect x="356.00" y="73" width="10.00" height="10" fill="#ed91b3"/>
+<text x="372" y="83" font-size="14" font-weight="500" text-anchor="start" fill="#fff0d5">Rust</text>
+<text x="502" y="83" font-size="14" font-weight="700" text-anchor="end" fill="#ed91b3">15.1%</text>
+<rect x="337.99" y="41" width="49.27" height="17" fill="#ad99ff"/>
+<rect x="18.00" y="98" width="10.00" height="10" fill="#ad99ff"/>
+<text x="34" y="108" font-size="14" font-weight="500" text-anchor="start" fill="#fff0d5">Swift</text>
+<text x="164" y="108" font-size="14" font-weight="700" text-anchor="end" fill="#ad99ff">10.2%</text>
+<rect x="387.25" y="41" width="32.36" height="17" fill="#7acaff"/>
+<rect x="187.00" y="98" width="10.00" height="10" fill="#7acaff"/>
+<text x="203" y="108" font-size="14" font-weight="500" text-anchor="start" fill="#fff0d5">TypeScript</text>
+<text x="333" y="108" font-size="14" font-weight="700" text-anchor="end" fill="#7acaff">6.7%</text>
+<rect x="419.61" y="41" width="21.63" height="17" fill="#f5dc77"/>
+<rect x="356.00" y="98" width="10.00" height="10" fill="#f5dc77"/>
+<text x="372" y="108" font-size="14" font-weight="500" text-anchor="start" fill="#fff0d5">Lean</text>
+<text x="502" y="108" font-size="14" font-weight="700" text-anchor="end" fill="#f5dc77">4.5%</text>
+<rect x="441.24" y="41" width="16.29" height="17" fill="#fd846e"/>
+<rect x="18.00" y="123" width="10.00" height="10" fill="#fd846e"/>
+<text x="34" y="133" font-size="14" font-weight="500" text-anchor="start" fill="#fff0d5">Kotlin</text>
+<text x="164" y="133" font-size="14" font-weight="700" text-anchor="end" fill="#fd846e">3.4%</text>
+<rect x="457.53" y="41" width="15.60" height="17" fill="#51b6a9"/>
+<rect x="187.00" y="123" width="10.00" height="10" fill="#51b6a9"/>
+<text x="203" y="133" font-size="14" font-weight="500" text-anchor="start" fill="#fff0d5">C++</text>
+<text x="333" y="133" font-size="14" font-weight="700" text-anchor="end" fill="#51b6a9">3.2%</text>
+<rect x="473.13" y="41" width="28.87" height="17" fill="#988eaf"/>
+<rect x="356.00" y="123" width="10.00" height="10" fill="#988eaf"/>
+<text x="372" y="133" font-size="14" font-weight="500" text-anchor="start" fill="#fff0d5">Other</text>
+<text x="502" y="133" font-size="14" font-weight="700" text-anchor="end" fill="#988eaf">6.0%</text>
+</g>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="192" viewBox="0 0 120 64" role="img">
+<title>Uzume</title>
+<!-- Lettering set in Singleline JP Font v1.0.0 by eightman999. -->
+<rect width="120" height="64" rx="4" fill="#302854"/>
+<g shape-rendering="crispEdges">
+<path fill="#e9a0e6" d="M15 13h3v1h-3z"/>
+<path fill="#e9a0e6" d="M16 12h1v3h-1z"/>
+<path fill="#e9a0e6" d="M95 30h3v1h-3z"/>
+<path fill="#e9a0e6" d="M96 29h1v3h-1z"/>
+<path fill="#e9a0e6" d="M26 34h3v1h-3z"/>
+<path fill="#e9a0e6" d="M27 33h1v3h-1z"/>
+<path fill="#e9a0e6" d="M101 9h3v1h-3z"/>
+<path fill="#e9a0e6" d="M102 8h1v3h-1z"/>
+<path fill="#fff0d5" d="M28 8h1v1h-1z"/>
+<path fill="#fff0d5" d="M10 28h1v1h-1z"/>
+<path fill="#fff0d5" d="M86 8h1v1h-1z"/>
+<path fill="#fff0d5" d="M110 20h1v1h-1z"/>
+<path fill="#fff0d5" d="M14 38h1v1h-1z"/>
+<path fill="#fff0d5" d="M77 38h1v1h-1z"/>
+<path fill="#e9a0e6" d="M6 44h108v1h-108z"/>
+<path fill="#1a1532" d="M38 12h48v28h-48z"/>
+<path fill="#1a1532" d="M36 10h48v28h-48z"/>
+<path fill="#ea8bb5" d="M37 11h46v26h-46z"/>
+<path fill="#ffe5ad" d="M38 12h44v18h-44z"/>
+<path fill="#fd735b" d="M38 15h44v2h-44z"/>
+<path fill="#fcad55" d="M38 17h44v2h-44z"/>
+<path fill="#a45479" d="M43 20h34v8h-34z"/>
+<path fill="#1a1532" d="M44 21h32v6h-32z"/>
+<path fill="#fff0d5" d="M46 21h5v6h-5z"/>
+<path fill="#fff0d5" d="M45 22h7v4h-7z"/>
+<path fill="#1a1532" d="M47 23h3v2h-3z"/>
+<path fill="#fff0d5" d="M69 21h5v6h-5z"/>
+<path fill="#fff0d5" d="M68 22h7v4h-7z"/>
+<path fill="#1a1532" d="M70 23h3v2h-3z"/>
+<path fill="#aa79c1" d="M55 22h10v4h-10z"/>
+<path fill="#71519c" d="M60 22h4v4h-4z"/>
+<path fill="#fff0d5" d="M56 22h1v3h-1z"/>
+<path fill="#984f7b" d="M47 31h26v2h2v4H45v-4h2z"/>
+<path fill="#1a1532" d="M49 33h2v2h-2z"/>
+<path fill="#1a1532" d="M69 33h2v2h-2z"/>
+<path fill="#78f6d0" d="M24 21h4v-9h2v2h3v3h-3v7h-6zM89 17h3v-6h2v1h2v2h-2v5h-5z"/>
+</g>
+<text x="8" y="58" font-family="ui-monospace, Menlo, Consolas, monospace" fill="#fff0d5" font-size="10" font-weight="700">Uzume</text>
+<path fill="#f8a3d0" d="M101 50h10v10h-2v-7l-8 8-1.5-1.5 8-8H101z"/>
+</svg>

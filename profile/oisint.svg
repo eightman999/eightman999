@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="192" viewBox="0 0 120 64" role="img">
+<title>OISINT</title>
+<!-- Lettering set in Singleline JP Font v1.0.0 by eightman999. -->
+<rect width="120" height="64" rx="4" fill="#462638"/>
+<g shape-rendering="crispEdges">
+<path fill="#fc906c" d="M15 13h3v1h-3z"/>
+<path fill="#fc906c" d="M16 12h1v3h-1z"/>
+<path fill="#fc906c" d="M95 30h3v1h-3z"/>
+<path fill="#fc906c" d="M96 29h1v3h-1z"/>
+<path fill="#fc906c" d="M26 34h3v1h-3z"/>
+<path fill="#fc906c" d="M27 33h1v3h-1z"/>
+<path fill="#fc906c" d="M101 9h3v1h-3z"/>
+<path fill="#fc906c" d="M102 8h1v3h-1z"/>
+<path fill="#fff0d5" d="M28 8h1v1h-1z"/>
+<path fill="#fff0d5" d="M10 28h1v1h-1z"/>
+<path fill="#fff0d5" d="M86 8h1v1h-1z"/>
+<path fill="#fff0d5" d="M110 20h1v1h-1z"/>
+<path fill="#fff0d5" d="M14 38h1v1h-1z"/>
+<path fill="#fff0d5" d="M77 38h1v1h-1z"/>
+<path fill="#fc906c" d="M6 44h108v1h-108z"/>
+<path fill="#21162f" d="M40 37h40v2h-40z"/>
+<path fill="#f87654" d="M38 22h44v5h-3v3h-3v3h-5v4H49v-4h-5v-3h-3v-3h-3z"/>
+<path fill="#fff0d5" d="M38 22h44v3h-44z"/>
+<path fill="#ffbf62" d="M41 20h3v-2h7v-2h17v2h8v2h4v2H41z"/>
+<path fill="#78f6d0" d="M43 19h7v3h-7z"/>
+<path fill="#52b377" d="M46 17h4v2h-4z"/>
+<path fill="#fff0d5" d="M53 15h8v7h-8z"/>
+<path fill="#fff0d5" d="M52 17h10v4h-10z"/>
+<path fill="#ff944d" d="M55 17h5v4h-5z"/>
+<path fill="#ffb881" d="M43 26h34v1h-34z"/>
+<path fill="#fff0d5" d="M51 35h18v2h-18z"/>
+<path fill="#1a1532" d="M49 29h2v2h-2z"/>
+<path fill="#1a1532" d="M69 29h2v2h-2z"/>
+<path fill="#1a1532" d="M58 31h4v1h-4z"/>
+<path fill="#fff0d5" d="M62 21l19-16 2 1-18 15zM67 21l20-12 2 1-19 11z"/>
+<path fill="#fd87a3" d="M51 13v-3h1V8h-1V6h2v3h1v2h-1v2z M58 12v-2h-1V7h1V5h2v3h-1v2h1v2z"/>
+</g>
+<text x="8" y="58" font-family="ui-monospace, Menlo, Consolas, monospace" fill="#fff0d5" font-size="10" font-weight="700">OISINT</text>
+<path fill="#ffb37e" d="M101 50h10v10h-2v-7l-8 8-1.5-1.5 8-8H101z"/>
+</svg>

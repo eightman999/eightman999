@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="362" viewBox="0 0 520 181" role="img">
+<title>Repositories by disk usage</title>
+<rect width="520" height="181" rx="7" fill="#211b37"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="18" y="26" font-size="16" font-weight="700" text-anchor="start" fill="#fff0d5">Repositories by disk usage</text>
+<text x="502" y="26" font-size="14" font-weight="500" text-anchor="end" fill="#d1c7e4">KB</text>
+<text x="18" y="51" font-size="14" font-weight="500" text-anchor="start" fill="#fff0d5">0–9</text>
+<rect x="133.00" y="41" width="323.00" height="10" fill="#3a3056"/>
+<rect x="133.00" y="41" width="323.00" height="10" fill="#78f6d0"/>
+<text x="502" y="51" font-size="14" font-weight="500" text-anchor="end" fill="#fff0d5">223</text>
+<text x="18" y="74" font-size="14" font-weight="500" text-anchor="start" fill="#fff0d5">10–99</text>
+<rect x="133.00" y="64" width="323.00" height="10" fill="#3a3056"/>
+<rect x="133.00" y="64" width="56.49" height="10" fill="#ffb36b"/>
+<text x="502" y="74" font-size="14" font-weight="500" text-anchor="end" fill="#fff0d5">39</text>
+<text x="18" y="97" font-size="14" font-weight="500" text-anchor="start" fill="#fff0d5">100–999</text>
+<rect x="133.00" y="87" width="323.00" height="10" fill="#3a3056"/>
+<rect x="133.00" y="87" width="30.42" height="10" fill="#ed91b3"/>
+<text x="502" y="97" font-size="14" font-weight="500" text-anchor="end" fill="#fff0d5">21</text>
+<text x="18" y="120" font-size="14" font-weight="500" text-anchor="start" fill="#fff0d5">1,000–9,999</text>
+<rect x="133.00" y="110" width="323.00" height="10" fill="#3a3056"/>
+<rect x="133.00" y="110" width="13.04" height="10" fill="#ad99ff"/>
+<text x="502" y="120" font-size="14" font-weight="500" text-anchor="end" fill="#fff0d5">9</text>
+<text x="18" y="143" font-size="14" font-weight="500" text-anchor="start" fill="#fff0d5">10,000–99,999</text>
+<rect x="133.00" y="133" width="323.00" height="10" fill="#3a3056"/>
+<rect x="133.00" y="133" width="18.83" height="10" fill="#7acaff"/>
+<text x="502" y="143" font-size="14" font-weight="500" text-anchor="end" fill="#fff0d5">13</text>
+<text x="18" y="166" font-size="14" font-weight="500" text-anchor="start" fill="#fff0d5">100,000+</text>
+<rect x="133.00" y="156" width="323.00" height="10" fill="#3a3056"/>
+<rect x="133.00" y="156" width="5.79" height="10" fill="#f5dc77"/>
+<text x="502" y="166" font-size="14" font-weight="500" text-anchor="end" fill="#fff0d5">4</text>
+</g>
+</svg>

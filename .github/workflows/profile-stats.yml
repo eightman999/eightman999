@@ -1,0 +1,47 @@
+name: Refresh profile statistics
+
+on:
+  schedule:
+    - cron: '17 1 * * 1' # Monday 10:17 JST, after the UTC week ends
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: profile-stats
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'eightman999/eightman999' && github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Refresh public activity, languages and repository sizes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 scripts/update_profile.py || {
+            echo "Retrying after 30 seconds with a fresh snapshot."
+            sleep 30
+            python3 scripts/update_profile.py
+          }
+
+      - name: Publish changed statistics
+        shell: bash
+        run: |
+          git add -- README.md README.en.md profile/repositories{,.en}.md \
+            profile/{weeks,languages,sizes}-{ja,en}.svg
+          git diff --cached --check
+          if git diff --cached --quiet; then
+            echo "Profile statistics are already up to date."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore(profile): refresh GitHub statistics'
+          git push origin HEAD:refs/heads/master
